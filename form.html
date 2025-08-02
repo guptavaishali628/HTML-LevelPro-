@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+  <!---------------------------form----------------------------->
+  <form action="/action.php">
+      <!----------------label------------------------------------>
+    <h1>Name</h1>  
+    <label for="id1">
+      <!--------------Input------------------------------------>
+      <input type="text" placeholder="Type Somthing here..">
+    </label><br>
+     
+    <h1>Password</h1>
+    <label for="id2">
+      <input type="password" placeholder="password">
+    </label><br> 
+    
+    <!----------------------Radio button----------------------->
+    <h1>Select your class</h1>
+    <label for="id3">
+      <input type="radio" value="XII" name="class" id="id3">class XII
+    </label><br>
+
+    <label id="id4"> 
+      <input type="radio" value="XI" name="class" id="id4">class XI
+    </label><br>
+
+    <!-----------------------checkbox-------------------------->
+    <h1>Select for subjects</h1>
+    <label for id="id5">
+      <input type="checkbox" value="Math" name="subject" id="id5">Math
+    </label>
+    <label for id="id6">
+      <input type="checkbox" value="Physics" name="subject" id="id6">Physics
+    </label> 
+    <label for id="id7">
+      <input type="checkbox" value="Chemistry" name="subject" id="id7">Chemistry
+    </label><br>
+    
+   <!--------------------Drop-down list(select)-->
+    <h1>Select your city</h1>
+    <label for="city">
+      <select name="city" id="city">
+        <option value="Delhi">Delhi</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Banglore">Banglore</option>
+      </select><br>
+    </label>
+
+    <!----------------------TextArea(feedback)------------------------->
+    <h1>Feedback</h1>
+    <label for="id8">
+      <textarea placeholder="Pls give us your valuable feedback!" rows="5" id="id8"></textarea>
+    </label>
+
+    <!--------------------Submit-------------------------------------->
+    <h1>Submit</h1>
+    <label for="id9">
+      <input type="button" value="Submit" >
+    </label>
+
+  </form>  
+    
+</body>
+</html>
